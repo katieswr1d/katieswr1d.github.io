@@ -68,15 +68,17 @@
 							<article class="post featured">
 								<header class="major">
 									<span class="date">April 25, 2017</span>
-									<h2><a href="#">And this is a<br />
+									<h2><a href="article.html">And this is a<br />
 									massive headline</a></h2>
 									<p>Aenean ornare velit lacus varius enim ullamcorper proin aliquam<br />
 									facilisis ante sed etiam magna interdum congue. Lorem ipsum dolor<br />
 									amet nullam sed etiam veroeros.</p>
 								</header>
-								<a href="#" class="image main"><img src="images/pic01.jpg" alt="" /></a>
+								<!-- Изменено: ведет на article.html -->
+								<a href="article.html" class="image main"><img src="images/pic01.jpg" alt="" /></a>
 								<ul class="actions special">
-									<li><a href="#" class="button large">Full Story</a></li>
+									<!-- Изменено: добавлена цель click_main_article -->
+									<li><a href="article.html" class="button large" onclick="ym(114826232, 'reachGoal', 'click_main_article'); return true;">Full Story</a></li>
 								</ul>
 							</article>
 
@@ -91,7 +93,8 @@
 									<a href="#" class="image fit"><img src="images/pic02.jpg" alt="" /></a>
 									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
 									<ul class="actions special">
-										<li><a href="#first" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
+										<!-- Здесь цель click_news -->
+										<li><a href="#" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
 									</ul>
 								</article>
 								<article>
@@ -103,7 +106,7 @@
 									<a href="#" class="image fit"><img src="images/pic03.jpg" alt="" /></a>
 									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
 									<ul class="actions special">
-										<li><a href="#first" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
+										<li><a href="#" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
 									</ul>
 								</article>
 								<article>
@@ -115,7 +118,7 @@
 									<a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a>
 									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
 									<ul class="actions special">
-										<li><a href="#first" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
+										<li><a href="#" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
 									</ul>
 								</article>
 								<article>
@@ -127,7 +130,7 @@
 									<a href="#" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
 									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
 									<ul class="actions special">
-										<li><a href="#first" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
+										<li><a href="#" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
 									</ul>
 								</article>
 								<article>
@@ -139,7 +142,7 @@
 									<a href="#" class="image fit"><img src="images/pic06.jpg" alt="" /></a>
 									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
 									<ul class="actions special">
-										<li><a href="#first" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
+										<li><a href="#" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
 									</ul>
 								</article>
 								<article>
@@ -151,7 +154,7 @@
 									<a href="#" class="image fit"><img src="images/pic07.jpg" alt="" /></a>
 									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
 									<ul class="actions special">
-										<li><a href="#first" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
+										<li><a href="#" class="button" onclick="ym(114826232, 'reachGoal', 'click_news'); return true;">Full Story</a></li>
 									</ul>
 								</article>
 							</section>
@@ -192,6 +195,7 @@
 									</div>
 								</div>
 								<ul class="actions">
+									<!-- Изменено: добавлена цель form_send -->
 									<li><input type="submit" value="Send Message" class="primary" onclick="ym(114826232, 'reachGoal', 'form_send'); return true;" /></li>
 								</ul>
 							</form>
